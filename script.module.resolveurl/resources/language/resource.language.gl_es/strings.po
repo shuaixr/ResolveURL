@@ -407,3 +407,15 @@ msgstr "Limpar o ficheiro de configuración"
 msgctxt "#33102"
 msgid "Settings File cleaned"
 msgstr "Limpou o ficheiro de configuración"
+
+msgctxt "#33103"
+msgid "Debrider Resolver Authorized"
+msgstr "Debrider Resolver autorizado"
+
+msgctxt "#33104"
+msgid "Debrider Authorization Reset"
+msgstr "Restableceuse a autorización do Debrider"
+
+msgctxt "#33105"
+msgid "Confirm the code below in the account interface."
+msgstr "Confirma o código de abaixo na interface da conta."

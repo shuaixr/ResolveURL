@@ -410,3 +410,15 @@ msgstr "Pulisci il file delle impostazioni"
 msgctxt "#33102"
 msgid "Settings File cleaned"
 msgstr "File delle impostazioni pulito"
+
+msgctxt "#33103"
+msgid "Debrider Resolver Authorized"
+msgstr "Debrider Resolver autorizzato"
+
+msgctxt "#33104"
+msgid "Debrider Authorization Reset"
+msgstr "Ripristino autorizzazione Debrider"
+
+msgctxt "#33105"
+msgid "Confirm the code below in the account interface."
+msgstr "Conferma il codice sottostante nell'interfaccia dell'account."

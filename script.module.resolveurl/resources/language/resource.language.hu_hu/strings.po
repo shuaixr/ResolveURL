@@ -399,3 +399,15 @@ msgstr "Beállítások megtisztítása"
 msgctxt "#33102"
 msgid "Settings File cleaned"
 msgstr "Beállítások megtisztítva"
+
+msgctxt "#33103"
+msgid "Debrider Resolver Authorized"
+msgstr "A Debrider Resolver engedélyezve"
+
+msgctxt "#33104"
+msgid "Debrider Authorization Reset"
+msgstr "Debrider engedély visszaállítása"
+
+msgctxt "#33105"
+msgid "Confirm the code below in the account interface."
+msgstr "Erősítse meg az alábbi kódot a fiók felületén."

@@ -413,3 +413,15 @@ msgstr "Očistite datoteku postavki"
 msgctxt "#33102"
 msgid "Settings File cleaned"
 msgstr "Datoteka postavki je očišćena"
+
+msgctxt "#33103"
+msgid "Debrider Resolver Authorized"
+msgstr "Debrider Resolver autoriziran"
+
+msgctxt "#33104"
+msgid "Debrider Authorization Reset"
+msgstr "Resetiranje autorizacije Debridera"
+
+msgctxt "#33105"
+msgid "Confirm the code below in the account interface."
+msgstr "Potvrdite kôd u nastavku u sučelju računa."

@@ -409,3 +409,15 @@ msgstr "Curățați fișierul de setări"
 msgctxt "#33102"
 msgid "Settings File cleaned"
 msgstr "Fișierul de setări a fost curățat"
+
+msgctxt "#33103"
+msgid "Debrider Resolver Authorized"
+msgstr "Resolver Debrider autorizat"
+
+msgctxt "#33104"
+msgid "Debrider Authorization Reset"
+msgstr "Resetare autorizație Debrider"
+
+msgctxt "#33105"
+msgid "Confirm the code below in the account interface."
+msgstr "Confirmați codul de mai jos în interfața contului."

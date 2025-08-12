@@ -407,3 +407,15 @@ msgstr "Einstellungsdatei bereinigen"
 msgctxt "#33102"
 msgid "Settings File cleaned"
 msgstr "Einstellungsdatei bereinigt"
+
+msgctxt "#33103"
+msgid "Debrider Resolver Authorized"
+msgstr "Debrider-Resolver autorisiert"
+
+msgctxt "#33104"
+msgid "Debrider Authorization Reset"
+msgstr "Debrider-Autorisierung zurückgesetzt"
+
+msgctxt "#33105"
+msgid "Confirm the code below in the account interface."
+msgstr "Bestätigen Sie den folgenden Code in der Kontoberfläche."

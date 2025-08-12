@@ -410,3 +410,15 @@ msgstr "Rengjør innstillingsfil"
 msgctxt "#33102"
 msgid "Settings File cleaned"
 msgstr "Innstillinger Filen er renset"
+
+msgctxt "#33103"
+msgid "Debrider Resolver Authorized"
+msgstr "Debrider-løser autorisert"
+
+msgctxt "#33104"
+msgid "Debrider Authorization Reset"
+msgstr "Tilbakestilling av Debrider-autorisasjon"
+
+msgctxt "#33105"
+msgid "Confirm the code below in the account interface."
+msgstr "Bekreft koden nedenfor i kontogrensesnittet."

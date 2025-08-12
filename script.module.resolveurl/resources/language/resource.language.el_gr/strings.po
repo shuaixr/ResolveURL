@@ -408,3 +408,15 @@ msgstr "Καθαρίστε το αρχείο ρυθμίσεων"
 msgctxt "#33102"
 msgid "Settings File cleaned"
 msgstr "Καθαρίστε το αρχείο ρυθμίσεων"
+
+msgctxt "#33103"
+msgid "Debrider Resolver Authorized"
+msgstr "Εξουσιοδοτημένος επιλυτής Debrider"
+
+msgctxt "#33104"
+msgid "Debrider Authorization Reset"
+msgstr "Επαναφορά εξουσιοδότησης Debrider"
+
+msgctxt "#33105"
+msgid "Confirm the code below in the account interface."
+msgstr "Επιβεβαιώστε τον παρακάτω κωδικό στη διεπαφή του λογαριασμού."

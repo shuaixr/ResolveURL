@@ -115,5 +115,8 @@ STRINGS = {
     'rd_background': 33095,
     'rd_get': 33096,
     'clean_settings': 33101,
-    'settings_cleaned': 33102
+    'settings_cleaned': 33102,
+    'debrider_authorized': 33103,
+    'debrider_auth_reset': 33104,
+    'debrider_cnfirm_code': 33105,
 }

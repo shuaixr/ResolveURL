@@ -35,6 +35,7 @@ MODES = __enum(
     AUTH_PM='auth_pm', RESET_PM='reset_pm', AUTH_RD='auth_rd', RESET_RD='reset_rd',
     AUTH_AD='auth_ad', RESET_AD='reset_ad', AUTH_LS='auth_ls', RESET_LS='reset_ls',
     AUTH_DL='auth_dl', RESET_DL='reset_dl', AUTH_UB='auth_ub', RESET_UB='reset_ub',
+    AUTH_DER='auth_der', RESET_DER='reset_der',
     RESET_CACHE='reset_cache',
     CLEAN_SETTINGS='clean_settings'
 )
@@ -57,6 +58,24 @@ def reset_pm():
     pm = premiumize_me.PremiumizeMeResolver()
     pm.reset_authorization()
     kodi.notify(msg=kodi.i18n('pm_auth_reset'), duration=5000)
+
+@url_dispatcher.register(MODES.AUTH_DER)
+def auth_der():
+    kodi.close_all()
+    kodi.sleep(500)  # sleep or authorize won't work for some reason
+    from resolveurl.plugins import debrider
+    if debrider.DebriderResolver().authorize_resolver():
+        kodi.notify(msg=kodi.i18n('debrider_authorized'), duration=5000)
+
+
+@url_dispatcher.register(MODES.RESET_DER)
+def reset_rd():
+    kodi.close_all()
+    kodi.sleep(500)  # sleep or reset won't work for some reason
+    from resolveurl.plugins import debrider
+    rd = debrider.DebriderResolver()
+    rd.reset_authorization()
+    kodi.notify(msg=kodi.i18n('debrider_auth_reset'), duration=5000)
 
 
 @url_dispatcher.register(MODES.AUTH_RD)

@@ -407,3 +407,15 @@ msgstr "Vyčistit soubor nastavení"
 msgctxt "#33102"
 msgid "Settings File cleaned"
 msgstr "Soubor nastavení vyčištěn"
+
+msgctxt "#33103"
+msgid "Debrider Resolver Authorized"
+msgstr "Debrider Resolver autorizován"
+
+msgctxt "#33104"
+msgid "Debrider Authorization Reset"
+msgstr "Resetování autorizace debrideru"
+
+msgctxt "#33105"
+msgid "Confirm the code below in the account interface."
+msgstr "Potvrďte kód níže v rozhraní účtu."

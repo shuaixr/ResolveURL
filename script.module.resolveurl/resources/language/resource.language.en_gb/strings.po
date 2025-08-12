@@ -408,3 +408,15 @@ msgstr ""
 msgctxt "#33102"
 msgid "Settings File cleaned"
 msgstr ""
+
+msgctxt "#33103"
+msgid "Debrider Resolver Authorized"
+msgstr "Debrider Resolver Authorised"
+
+msgctxt "#33104"
+msgid "Debrider Authorization Reset"
+msgstr "Debrider Authorisation Reset"
+
+msgctxt "#33105"
+msgid "Confirm the code below in the account interface."
+msgstr "Confirm the code below in the account interface."

@@ -408,3 +408,15 @@ msgstr "Vyčistiť súbor nastavení"
 msgctxt "#33102"
 msgid "Settings File cleaned"
 msgstr "Nastavenia Súbor vyčistený"
+
+msgctxt "#33103"
+msgid "Debrider Resolver Authorized"
+msgstr "Debrider Resolver autorizovaný"
+
+msgctxt "#33104"
+msgid "Debrider Authorization Reset"
+msgstr "Resetovanie autorizácie Debrider"
+
+msgctxt "#33105"
+msgid "Confirm the code below in the account interface."
+msgstr "Potvrďte kód nižšie v rozhraní účtu."
